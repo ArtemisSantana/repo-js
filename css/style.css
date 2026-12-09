@@ -1,0 +1,112 @@
+/* Estilo geral da pariga */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Título principal*/
+h1 {
+    text-align: center;
+    color: black;
+}
+
+/* Texto abaixo do título */
+body > p {
+    text-align: center;
+    color: black;
+}
+
+/* Fomulário */
+form {
+    width: 700px;
+    max-width: 90%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Blocos principais */
+form > div {
+    margin-bottom: 25px;
+}
+
+/* Títulos das seções*/
+h2 {
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding: 8px;
+}
+
+/* Labels */
+label,
+span {
+    font-weight: bold;
+}
+
+/* Campos de texto */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px;
+
+    border: 1px solid #bbb;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+}
+/* Quando o usuário clicar em um campo */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 1px solid #4a90e2;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+/* Espaço entre as opções */
+input[type="radio"] + label {
+    margin-right: 20px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    margin-right: 10px;
+}
+
+/* Botão cadastrar */
+button[type="submit"] {
+    background-color: #2e7d32;
+    color: white
+}
+
+/* Botão limpar */
+button[type="reset"] {
+    background-color: #d32f2f;
+    color: white;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    opacity: 0.8;
+}

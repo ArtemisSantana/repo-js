@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cadastro de produto</title>
+</head>
+<body>
+    <h1>Cadastro de produtos</h1>
+    <p>Preencha os dados abaixo para cadastrar um produto.</p>
+
+    <form action="" method="get">
+
+            <h2>Dados do produto</h2>
+
+            <div>
+                <label for="codigo de produto">Codigo do produto:</label><br>
+                <input type="number" id="codigo do produto" required><br>
+                  
+                <label for="nome do produto">Nome do produto:</label><br>
+                <input type="text" id="nome do produto" required><br>
+            </div>
+            <div>
+                <label for="categoria">Categoria:</label><br>
+                <select name="categoria" id="categoria" required>
+                    <option value="" selected disabled>Selecione uma categoria</option>
+                    <option value="alimentos">Alimentos</option>
+                    <option value="bebidas">Bebidas</option>
+                    <option value="limpeza">Limpeza</option>
+                    <option value="higiene">Higiene pessoal</option>
+                    <option value="informatica">Informática</option>
+                    <option value="outros">Outros</option>
+                </select>
+            <div>
+                <label for="descricao">Descrição do produto:</label><br>
+                <textarea
+                    id="descricao"
+                    name="descricao"
+                    rows="4"
+                    cols="40"
+                ></textarea>
+            </div>    
+            </div>
+       
+    </form>
+            <form action="" method="get">
+                
+                    <h2>Estoque e venda</h2>
+
+                    <div>
+                        <label for="preco de venda">Preço de venda (R$):</label><br>
+                        <input type="number" id="preco de venda" required><br>
+
+                        <label for="quantidade em produto">Quantidade em produto:</label><br>
+                        <input type="number" id="quantidade em produto" required><br>
+            <div>
+                <label for="unidade de medida">Unidade de medida:</label><br>
+
+                <select name="unidade de medida" id="unidade de medida" required><br>
+                    <option value="" selected disabled>Unidade</option><br>
+                    <option value="kg">Quilogramas</option>
+                    <option value="km">Quilômetros</option>
+                    <option value="cm">Centímentros</option>
+                    <option value="°c">Graus celsius</option>
+                </select>
+            </div>        
+                    </div>
+            <div>
+                <label for="data">Data de cadastro:</label><br>
+                <input type="date" id="date" required><br>
+
+                <label for="situacao do produto">Situação do produto:</label><br>
+            
+                <div>
+                
+                <input
+                    type="radio"
+                    id="ativo"
+                    name="situacao"
+                    value="ativo"
+                    checked
+                >
+                <label for="ativo">Ativo</label>
+
+                <input
+                    type="radio"
+                    id="inativo"
+                    name="situacao"
+                    value="inativo"
+                >
+                <label for="inativo">Inativo</label>
+            </div>
+            
+
+                <br><br>
+
+
+                <Button type="submit">Cadastrar produto</Button>
+                <Button type="reset">Limpar campos</Button><br>
+                
+            </div>
+                <p>Confira os dados antes de cadastrar.</p>
+            </form>
+</body>    
+</html>

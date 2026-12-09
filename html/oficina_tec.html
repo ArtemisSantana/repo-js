@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="C:\Users\AULA\Desktop\visualg3.0.7\atividade artemis\frontend\css\oficina_tec.css">
+    <title>Oficinas de Tecnologia</title>
+</head>
+
+<body>
+    <header>
+        <h1>Oficinas de <em>Tecnologia</em></h1>
+        <h4>Do primeiro código ao primeiro protótipo. Escolha sua oficina.</h4>
+    </header>
+
+    <h2 class="titulo_2">Oficinas Disponíveis</h2>
+    <section>
+        <div class="oficina text_flex-direction">
+            <div class="card_1">
+                <img src="C:\Users\AULA\Desktop\visualg3.0.7\atividade artemis\frontend\img\html.ico" alt="html"><br>
+                <span><b>HTML</b></span>
+                <p>Estruture sua página</p>
+            </div>
+            <div class="card_2">
+                <img src="C:\Users\AULA\Desktop\visualg3.0.7\atividade artemis\frontend\img\css.ico" alt="css"><br>
+                <span><b>CSS</b></span>
+                <p>Crie cores e estilos</p>
+            </div>
+            <div class="card_3">
+                <img src="C:\Users\AULA\Desktop\visualg3.0.7\atividade artemis\frontend\img\figma.ico" alt="figma"><br>
+                <span><b>Design</b></span>
+                <p>Desenhe seu protótipo</p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <form action="" method="get">
+            <h2>Faça sua inscrição</h2>
+
+            <div class="text_flex_direction">
+
+                <div class="nome_div">
+                    <label for="text">Nome completo</label><br>
+                    <input type="text" placeholder="Digite seu nome" id="nome" required><br>
+
+                </div>
+
+
+                <div class="email_div">
+                    <label for="email">E-mail</label><br>
+                    <input type="email" placeholder="voce@exemplo.com" id="email" required><br>
+                </div>
+            </div>
+
+            <div class="select">
+              
+                <label for="select">Oficina</label>
+                <select name="oficina" id="oficina" required><br>
+                
+                <option value="" selected disabled>Selecione uma oficina</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Design">Design</option>
+                </select>
+            </div>
+            
+            <div class="left_submit_button">
+                <br><button type="submit">Inscrever-se</button>
+            </div>
+            
+           
+
+        </form>
+         
+    </div>
+
+
+    <footer>
+        <p>Desenvolvido por <b>Artemis</b> </p>
+    </footer>
+</body>
+
+</html>

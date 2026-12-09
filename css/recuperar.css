@@ -1,0 +1,107 @@
+/* Estilo geral da pagina */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2d2864;
+    margin: 0;
+    margin-top: 100px;
+    padding: 30px;
+}
+
+/* Imagem */
+.center_lock {
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: white;
+}
+
+/* Texto abaixo do título */
+body > p {
+    text-align: center;
+    color: white;
+}
+
+/* Formulário */
+form {
+    width: 382px;
+    max-width: 90%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Campos de texto */
+label {
+    text-align: center;
+
+    font-weight: bold;
+}
+
+.left_email_label {
+    text-align: left;
+    margin-left: 44px;
+}
+
+.left_senha_label {
+    text-align: left;
+    margin-left: 44px;
+}
+
+/* Campos de texto */
+.email, .password {
+    text-align: center;
+}
+
+/* borda input */
+input[type="email"],
+input[type="password"] {
+    border-radius: 16px;
+
+    padding: 8px;
+
+    width: 280px;
+}
+
+/* Borda quando clicar */
+input:focus {
+    outline: none;
+    
+    border: 1px solid #2d2864;
+}
+
+/* Blocos principais */
+form > div {
+    margin-bottom: 25px;
+}
+
+/* button */
+.submit {
+    text-align: center;
+}
+
+/* Button color*/
+button[type="submit"] {
+    background-color: #2d2864;
+
+    margin-top: 16px;
+
+    padding: 8px;
+
+    color: #ffffff;
+
+    width: 296px;
+
+    border-radius: 16px;
+
+    cursor: pointer;
+
+}
+
+Button:hover {
+    background-color: #453d91;
+    transition: 0.3s;
+}
